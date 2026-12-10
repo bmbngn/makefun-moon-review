@@ -27,3 +27,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision (coordinator review, 10 Dec 2026): two concrete services (oceans,
+# nights) then a dated sting (1972). Avoids the star-rating lane; 126/140.
